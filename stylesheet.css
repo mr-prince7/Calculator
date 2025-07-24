@@ -1,0 +1,245 @@
+/* start golabal rules */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* start root */
+:root{
+    --primary-color: #314385;
+    --secondary-color: #3350bb;
+    --third-color: #ff8d00;
+    --space-color: #314385;
+    --font-button: #f6f6f6;
+}
+
+.light{
+    --primary-color: #b7b7b7;
+    --secondary-color: #9f9f9f;
+    --third-color: #ff544b;
+    --space-color: #b7b7b7;
+    --font-color: #414141;
+    --font-button: #282828;
+}
+
+/* end root */
+/* End Global Rules */
+html{
+    font-family: "varuna",sans-serif;
+}
+body{
+    background:  linear-gradient(90deg, #00d2ff 0%, #3a47d5 100%);
+    width: 100vw;
+    display: grid;
+    place-items: center;
+}
+.container{
+    margin-top: 100px;
+    width: 500px;
+    height: 80vh;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: 80% 20%;
+    grid-template-rows: auto;
+    background-color: var(--primary-color);
+}
+.light .switch i:first-of-type{
+    display: none;
+}
+
+.switch i:last-child{
+    display: none;
+}
+.light .switch i:last-of-type{
+    display: block;
+}
+.container::selection{
+    background-color: var(--primary-color);
+    color: rgb(255, 136, 0);
+}
+
+.container .header{
+    width: 123%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin-top: 21px;
+}
+
+.container .switch{
+    font-size: 50px; 
+    cursor: pointer;
+    border: none;
+    background-color: var(--primary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: none;
+    color: var(--font-button);
+}
+
+.container .calc{
+    font-size: 25px;
+    color: var(--font-button);
+    letter-spacing: 5px;
+}
+
+.container input{
+    font-weight: 500;
+    height: 80px;
+    width: 90%;
+    font-size: 3rem;
+    padding-left: 4%;
+    margin: 0 auto;
+    border-radius: 20px;
+    color: var(--font-button);
+    background-color:var(--space-color);
+    grid-column-start: 1;
+    grid-column-end: 3;
+    border: none;
+}
+
+.container .maain{
+    background-color: var(--space-color);
+    display: grid;
+    border-radius: 20px;
+    grid-template-columns: 80% 20%;
+    grid-column-start: 1;
+    grid-column-end: 3;
+    padding: 13px;
+}
+
+.container .main{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    gap: 0 5px;
+}
+
+button{
+    cursor: pointer;
+    font-family: "varuna",sans-serif;
+    letter-spacing: 3px;
+    font-weight: 500;
+    text-align: center;
+    background-color: #292a6e;
+    border: none;
+    box-shadow: 0 0 12px rgb(0, 0, 0);
+    color: rgb(196, 196, 196);
+}
+
+button:hover{
+    background-color: var(--primary-color);
+    color: var(--font-color);
+}
+.container .main button{
+    width: 100px;
+    height: 50px;
+    border-radius: 8px;
+    font-size: 30px;
+    font-weight: 500;
+    
+}
+
+.container .sidebar{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    display: grid;
+}
+
+.container .sidebar button{
+    width: 100px;
+    height: 50px;
+    border-radius: 8px;
+    font-size: 30px;
+    font-weight: 500;
+    border: none;
+}
+
+.del{
+    background-color: var(--secondary-color);
+    color: var(--font-button);
+    border: none;
+}
+.del button{
+        border: none;
+
+}
+
+.container .reset{
+    margin-top: 10px;
+    grid-column-start: 1;
+    grid-column-end: 3;
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+.reset{
+    width: 100%;
+}
+.container .reset button{
+    width: 96%;
+    height: 50px;
+    border-radius: 8px;
+    font-size: 30px;
+    font-weight: 500; 
+    margin: 0 auto;
+    padding-top: 7px;
+    border: none;
+}
+.resett{
+    background-color: var(--secondary-color);
+    color: var(--font-button);
+}
+.equ{
+    background-color: var(--third-color);
+}
+@media (max-width:767px) {
+    .container{
+    margin-top: 150px;
+    width: 300px;
+    height: 40vh;
+    }
+    .container .switch{
+    font-size: 20px; 
+    }
+    .container .calc{
+    font-size: 18px;
+    }
+    .container input{
+    height: 50px;
+    font-size: 2rem;
+    }
+    .container .maain .main,
+    .container .maain .sidebar{
+        display: grid;
+        gap: 5px 5px;
+    }
+    .container .main button{
+    width: 60px;
+    height: 43px;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 500;
+    }
+    .container .sidebar button{
+    width: 60px;
+    height: 43px;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 500;
+    border: none;
+    }
+    .container .reset button{
+    width: 96%;
+    height: 43px;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 500; 
+    margin: 0 auto;
+    padding-top: 7px;
+    border: none;
+    }
+}
