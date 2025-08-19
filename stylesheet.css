@@ -6,10 +6,10 @@
 }
 /* start root */
 :root{
-    --primary-color: #314385;
-    --secondary-color: #3350bb;
+    --primary-color: #2e2e30;
+    --secondary-color: #363a47;
     --third-color: #ff8d00;
-    --space-color: #314385;
+    --space-color: #363a47;
     --font-button: #f6f6f6;
 }
 
@@ -28,7 +28,8 @@ html{
     font-family: "varuna",sans-serif;
 }
 body{
-    background:  linear-gradient(90deg, #00d2ff 0%, #3a47d5 100%);
+    /* background:  linear-gradient(90deg, #00d2ff 0%, #3a47d5 100%); */
+    background-image: url(maths.jpg);
     width: 100vw;
     display: grid;
     place-items: center;
@@ -42,6 +43,7 @@ body{
     grid-template-columns: 80% 20%;
     grid-template-rows: auto;
     background-color: var(--primary-color);
+    box-shadow: 7px 13px 23px #c9c9c9;
 }
 .light .switch i:first-of-type{
     display: none;
@@ -95,7 +97,7 @@ body{
     margin: 0 auto;
     border-radius: 20px;
     color: var(--font-button);
-    background-color:var(--space-color);
+    background-color:var(--primary-color);
     grid-column-start: 1;
     grid-column-end: 3;
     border: none;
